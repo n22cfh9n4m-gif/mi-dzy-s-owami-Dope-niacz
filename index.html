@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dopełniacz · teoria i ćwiczenia</title>
+<meta name="claude:search" content="Dopełniacz w польском языке: подробная теория (окончания, предлоги, числительные, глаголы с родительным падежом) и тренажёр с автопроверкой по упражнениям из учебника. Autor: Анастасия Внук, Między słowami.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bd:#6B1E2E;--bd2:#8E3346;--cream:#F6EEDF;--beige:#EADCC2;--pist:#A9CB98;--pist2:#D8E9CF;--ink:#2A1719;--ok:#2F6B3A;--bad:#A12A2A}
+*{box-sizing:border-box}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{margin:0;background:var(--cream);color:var(--ink);font:500 16px/1.7 Nunito,system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;color:var(--bd);line-height:1.1;margin:.2em 0}
+h1{font-size:46px;font-weight:800}
+h2{font-size:30px;font-weight:800;margin:0 0 10px}
+h3{font-size:21px;font-weight:700}
+.wrap{max-width:820px;margin:0 auto;padding:20px 16px 60px}
+.hero{text-align:center;padding:26px 18px;background:var(--pist2);border:3px solid var(--ink);border-radius:26px;box-shadow:8px 8px 0 var(--bd);position:relative;margin-bottom:28px}
+.hero .stk{position:absolute;font-size:42px}
+.sec{margin:34px 0 10px;position:relative}
+.sec .tab{display:inline-block;background:var(--bd);color:var(--cream);padding:4px 14px;border-radius:999px;font-weight:800;font-size:14px;letter-spacing:.02em;margin-bottom:8px}
+.card{background:#fff;border:3px solid var(--ink);border-radius:22px;padding:18px 20px;margin:14px 0;box-shadow:6px 6px 0 var(--pist)}
+.card.beige{background:var(--beige);box-shadow:6px 6px 0 var(--bd)}
+.card.pist{background:var(--pist2);box-shadow:6px 6px 0 var(--bd2)}
+.card.bord{background:var(--bd);color:var(--cream);box-shadow:6px 6px 0 var(--pist)}
+.card.bord h3,.card.bord b{color:#F4D9A0}
+.ico{font-size:34px;line-height:1;display:inline-block;margin-right:6px;vertical-align:middle}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.chip{background:#fff;border:2px solid var(--ink);border-radius:999px;padding:3px 12px;font-weight:700;font-size:15px}
+.ex{background:#fff;border:3px solid var(--ink);border-radius:22px;padding:16px 18px;margin:14px 0;box-shadow:6px 6px 0 var(--beige)}
+.ex .item{margin:9px 0}
+.n{display:inline-block;min-width:30px;background:var(--pist);border:2px solid var(--ink);border-radius:10px;text-align:center;font-weight:800;margin-right:6px;padding:0 4px}
+input{font:inherit;font-weight:700;width:150px;max-width:100%;padding:4px 10px;border:2.5px solid var(--bd);border-radius:12px;background:var(--cream);color:var(--ink)}
+input.w{width:230px}
+.hint{color:var(--bad);font-size:14px;font-weight:700;margin-left:6px}
+.why{display:block;background:var(--beige);border:2px solid var(--ink);border-radius:12px;padding:6px 10px;font-size:14px;margin:6px 0 4px;line-height:1.5}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:16px 0}
+button{background:var(--pist);color:var(--ink);border:3px solid var(--ink);border-radius:999px;padding:10px 22px;font:inherit;font-weight:800;cursor:pointer;box-shadow:3px 3px 0 var(--ink)}
+button.main{background:var(--bd);color:var(--cream)}
+button:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--pist);outline-offset:3px}
+details{margin-top:12px}
+summary{cursor:pointer;font-weight:800;color:var(--bd)}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0;background:#fff}
+th,td{border:2px solid var(--ink);padding:8px 6px;text-align:center}
+th{background:var(--beige);font-weight:800}
+td.l{background:var(--pist2);font-weight:800;color:var(--bd)}
+.ex-ok{color:var(--ok)}
+.tr{border-bottom:3px dotted var(--bd2);cursor:pointer;position:relative;font-weight:800}
+.tr .tip{display:none;position:absolute;left:0;top:1.8em;background:var(--bd);color:var(--cream);padding:4px 10px;border-radius:10px;font-size:14px;white-space:nowrap;z-index:3}
+.tr.open .tip{display:block}
+#report{display:none;background:var(--pist2);border:3px solid var(--ink);border-radius:22px;padding:16px 18px;box-shadow:6px 6px 0 var(--bd);margin-top:14px}
+#report .big{font-family:Fraunces,serif;font-size:34px;font-weight:800;color:var(--bd)}
+#report ol{padding-left:20px}
+footer{margin-top:44px;text-align:center;background:var(--beige);border:3px solid var(--ink);border-radius:26px;padding:22px 16px;box-shadow:8px 8px 0 var(--bd)}
+footer .auth{font-family:Fraunces,serif;font-size:26px;font-weight:800;color:var(--bd)}
+footer .role{font-style:italic;margin:2px 0 14px}
+.soc{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.soc a{display:inline-flex;align-items:center;gap:8px;background:var(--bd);color:var(--cream);text-decoration:none;padding:9px 16px;border-radius:999px;font-weight:800;border:2.5px solid var(--ink)}
+.soc svg{width:20px;height:20px;fill:none;stroke:var(--cream);stroke-width:2}
+.stks{display:flex;justify-content:center;gap:16px;font-size:30px;line-height:1.2;margin-bottom:6px}
+@media (max-width:560px){
+  .wrap{padding:14px 12px 48px}
+  h1{font-size:34px}
+  h2{font-size:24px}
+  h3{font-size:19px}
+  .hero{padding:20px 14px;box-shadow:5px 5px 0 var(--bd)}
+  .card,.ex{padding:14px 14px;box-shadow:4px 4px 0 var(--pist)}
+  .ex{box-shadow:4px 4px 0 var(--beige)}
+  .ex .item{line-height:2.1}
+  input{width:120px;padding:3px 6px}
+  input.w{width:160px}
+  .row{gap:8px}
+  button{padding:9px 14px;font-size:15px}
+  table{font-size:13px}
+  th,td{padding:6px 3px}
+  .soc a{padding:8px 12px;font-size:14px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <div class="stks" aria-hidden="true"><span>🥟</span><span>📚</span></div>
+  <p style="margin:0;font-weight:800">Język polski · Rzeczownik · Dopełniacz</p>
+  <h1>Kogo? Czego?</h1>
+  <p style="margin:6px 0 0">Nie mam <b>brata</b> · Nie ma <b>cukru</b> · Boję się <b>psów</b> · Kawa <b>bez</b> cukru</p>
+</header>
+
+<!-- ============ ТЕОРИЯ ============ -->
+<section class="sec" id="teoria">
+<span class="tab">TEORIA</span>
+<h2>Dopełniacz: что это и зачем</h2>
+
+<div class="card pist">
+  <h3><span class="ico">❓</span>Вопросы и смысл</h3>
+  <p>Dopełniacz отвечает на вопросы <b>kogo? czego?</b> (кого? чего?). В русском это родительный падеж, и его главная работа — показать, что <b>чего-то нет</b>, <b>сколько</b> этого, <b>у кого</b> или <b>откуда</b> оно, <b>для кого</b>, <b>до какого момента</b>.</p>
+  <div class="chips"><span class="chip">🚫 нет чего-то</span><span class="chip">🔢 сколько</span><span class="chip">📍 у кого / откуда</span><span class="chip">🎁 для кого</span><span class="chip">⏰ когда / до когда</span><span class="chip">💭 чего хочу / боюсь</span></div>
+</div>
+
+<div class="card">
+  <h3><span class="ico">🧩</span>Шесть главных случаев</h3>
+  <p><b>1. Отрицание.</b> Nie piszę zadania → <i>nie piszę zadania</i> (после «nie» прямое дополнение переходит в dopełniacz). Lubię mleko → nie lubię <b>mleka</b>.</p>
+  <p><b>2. Nie ma (был / будет).</b> Chleb <i>jest</i> → Chleba <b>nie ma</b>. Chleby są → Chlebów <b>nie ma</b>. Вместо «есть» ставим «nie ma», а субъект переходит в родительный.</p>
+  <p><b>3. Глаголы без предлога (dopełniacz прямо после глагола).</b> Полный список из учебника:</p>
+  <div class="chips">
+    <span class="chip">bać się</span><span class="chip">bronić</span><span class="chip">brakować / braknąć</span><span class="chip">chcieć</span><span class="chip">dokonywać / dokonać</span><span class="chip">domagać się</span><span class="chip">dotyczyć</span><span class="chip">dotykać / dotknąć</span><span class="chip">doznawać / doznać</span><span class="chip">(s)kosztować</span><span class="chip">lękać się</span><span class="chip">łyknąć</span><span class="chip">obawiać się</span><span class="chip">oczekiwać</span><span class="chip">odmawiać / odmówić</span><span class="chip">pilnować</span><span class="chip">potrzebować</span><span class="chip">pragnąć</span><span class="chip">skąpić</span><span class="chip">(s)próbować</span><span class="chip">spodziewać się</span><span class="chip">strzec</span><span class="chip">(po)szukać</span><span class="chip">ubywać / ubyć</span><span class="chip">(na)uczyć się</span><span class="chip">udzielać / udzielić</span><span class="chip">unikać / uniknąć</span><span class="chip">używać / użyć</span><span class="chip">wymagać</span><span class="chip">wstydzić się</span><span class="chip">wystarczać / wystarczyć</span><span class="chip">wzywać / wezwać</span><span class="chip">zabraniać / zabronić</span><span class="chip">zaczerpnąć</span><span class="chip">zakazywać / zakazać</span><span class="chip">zapominać / zapomnieć</span><span class="chip">zazdrościć</span><span class="chip">żałować</span><span class="chip">(za)żądać</span><span class="chip">życzyć</span>
+  </div>
+  <p><b>Przymiotniki с dopełniacz</b> (в роли сказуемого: był pewny swojego zdania): bliski, ciekawy, głodny, godny, pewny, spragniony, syty, świadomy, wart, winny, żądny.</p>
+  <p><b>Przedrostki do- / na-</b> меняют смысл: часто «добавить / достичь», и тогда dopełniacz: doczekać się <i>wiosny</i> (дождаться весны) — ale czekać <i>na wiosnę</i>; nabrać <i>jabłek</i> — ale brać <i>jabłka</i>; dolać <i>wody</i> — ale lać <i>wodę</i>; dożyć <i>stu lat</i> — ale żyć <i>sto lat</i>.</p>
+  <p><b>4. После числительных:</b> dwóch panów, pięć pań, sześć psów, siedem stołów.</p>
+  <p><b>5. После предлогов:</b> do, z, od, u, bez, dla, koło, obok, naprzeciwko, około, oprócz, podczas, sprzed, spod, w ciągu, z powodu.</p>
+  <p><b>6. Принадлежность и часть целого:</b> buty dziecka, brat Adama, butelka piwa, kostka masła.</p>
+</div>
+
+<h3 style="margin-top:20px"><span class="ico">🗺️</span>Таблица окончаний</h3>
+<table>
+  <tr><th></th><th>м.р. одуш.</th><th>м.р. неодуш.</th><th>ж.р.</th><th>ср.р.</th></tr>
+  <tr><td class="l">Сущ. ед.</td><td>-a<br><small>brat-a, kot-a</small></td><td>-a / -u<br><small>stolik-a · cukr-u</small></td><td>-y / -i<br><small>kawy · cebuli</small></td><td>-a<br><small>mleka, okna</small></td></tr>
+  <tr><td class="l">Прил. ед.</td><td colspan="2">-ego<br><small>dobrego, dużego, małego</small></td><td>-ej<br><small>dobrej, nowej</small></td><td>-ego<br><small>gorącego, taniego</small></td></tr>
+  <tr><td class="l">Сущ. мн.</td><td colspan="2">-ów · -i · -y<br><small>panów, nauczycieli, zębów</small></td><td>-Ø (ноль)<br><small>książek, cytryn</small></td><td>-Ø<br><small>ciastek, jajek</small></td></tr>
+  <tr><td class="l">Прил. мн.</td><td colspan="4">-ych (после твёрдых) · -ich (после мягких и k, g)<br><small>dużych · miłych · drogich · tanich</small></td></tr>
+</table>
+
+<div class="card beige">
+  <h3><span class="ico">🥁</span>Ед. ч.: -a или -u у мужского неодушевлённого</h3>
+  <p>Это самая частая ошибка. Запомнитесь группами-ассоциациями:</p>
+  <p><b>-u</b> — <i>транспорт</i> (samochodu, roweru, autobusu) · <i>абстракции</i> (problemu, hałasu, chaosu) · <i>жидкости</i> (soku, majonezu, kleju) · <i>собирательные</i> (makaronu, cukru, lasu) · <i>дни недели</i> (poniedziałku, piątku).</p>
+  <p><b>-a</b> — <i>месяцы</i> (stycznia, marca) · <i>спорт и игры</i> (tenisa, hokeja) · <i>танцы</i> (walca) · <i>посуда и приборы</i> (talerza, noża, garnka) · <i>инструменты</i> (młotka, klucza) · <i>фрукты, овощи</i> (banana, ogórka) · <i>валюты</i> (dolara) · <i>марки авто</i> (Forda, Adidasa).</p>
+  <p>Сомнение? Посмотрите в словаре (Wikisłownik) — там даётся форма родительного падежа.</p>
+</div>
+
+<div class="card">
+  <h3><span class="ico">🔤</span>Мн. ч.: -ów, -i, -y, -Ø</h3>
+  <p><b>-ów:</b> мужские существительные на твёрдую согласную (pan → panów, kot → kotów, stół → stołów).</p>
+  <p><b>-i:</b> мужские на мягкую (nauczyciel → nauczycieli, koń → koni, gość → gości) и на -b, -p, -w (karp → karpi, gołąb → gołębi).</p>
+  <p><b>-y:</b> мужские на функционально мягкую (miesiąc → miesięcy, pisarz → pisarzy, zając → zajęcy).</p>
+  <p><b>-Ø (ноль):</b> все женские на -a → -Ø (kawa → kaw, książka → książek), ср.р. (okno → okien), -isko/-ysko → -ń (nazwisko → nazwisk).</p>
+  <p><b>Фокус-правило:</b> вставные -e- (ruchome e): książka → książek, jajko → jajek, ciastko → ciastek. Чередования: o/ó (stół → stołów · pokój → pokoi), e/Ø (ojciec → ojców), ą/ę (miesiąc → miesięcy).</p>
+  <div class="card pist" style="margin:12px 0 0"><b>Двойные варианты:</b> pokoi | pokojów · koszy | koszów · lokali | lokalów — оба правильны.</div>
+</div>
+
+<div class="card bord">
+  <h3><span class="ico">🔢</span>Числительные</h3>
+  <p><b>1 + mianownik ед.</b>: jeden tydzień, jeden rok, jeden złoty.</p>
+  <p><b>2, 3, 4 + mianownik мн.</b>: dwa tygodnie, trzy lata, cztery złote. С мужскими личными: dwóch, trzech, czterech + gen. мн. (dwóch panów).</p>
+  <p><b>5 и больше + dopełniacz мн.</b>: pięć tygodni, sześć miesięcy, siedem lat, dziesięć złotych. Числа 12–14 (dwunastu, trzynastu, czternastu) — тоже dopełniacz.</p>
+</div>
+
+<div class="card beige">
+  <h3><span class="ico">🥛</span>Ilość и genitivus partitivus</h3>
+  <p><b>dużo, mało, trochę, parę, kilka, kilku, niewielu</b> — всегда с dopełniacz. Для исчисляемых существительных — мн.ч. (dużo dzieci, mało studentów). Для неисчисляемых — ед.ч. (trochę cukru, kilo mąki, kawałek sera).</p>
+  <p>Часть от целого: kupiłem <b>kawałek sera</b>, <b>bochenek chleba</b>, <b>trochę cebuli</b>.</p>
+</div>
+
+<div class="card">
+  <h3><span class="ico">📍</span>Предлоги с dopełniacz — по смыслу</h3>
+  <div class="chips"><span class="chip">➡️ do (куда)</span><span class="chip">⬅️ z (откуда)</span><span class="chip">👤 od (от кого)</span><span class="chip">🏠 u (у кого)</span><span class="chip">🚫 bez (без)</span><span class="chip">🎁 dla (для)</span><span class="chip">🔵 koło / obok (рядом)</span><span class="chip">↔️ naprzeciwko (напротив)</span><span class="chip">⏰ do / od (до / с)</span><span class="chip">📅 około (около)</span><span class="chip">➕ oprócz (кроме)</span><span class="chip">⌛ podczas / w ciągu</span></div>
+  <details open><summary>💡 Разница z / od / u</summary>
+  <p><b>z</b> — выход из места (wracam z domu). <b>od</b> — от человека или от точки (dostałem list od mamy; od poniedziałku). <b>u</b> — нахождение у человека (byłam u Oli, u lekarza).</p>
+  </details>
+</div>
+
+<!-- ============ УПРАЖНЕНИЯ ============ -->
+<section class="sec" id="cwicz">
+<span class="tab">ĆWICZENIA</span>
+<h2>Тренажёр: наберите ответы и нажмите «Проверить»</h2>
+<p>Каждый блок отдельно. В конце — результат и кнопка копирования для Насти. Блоки из учебника помечены номерами.</p>
+</section>
+
+<div class="ex"><h3>Блок 1 · Ćw. 1 · Czytam artykuł → nie czytam artykułu</h3>
+<p>Правило: «nie» + dopełniacz. М.р. неодуш. — -a или -u по спискам из теории.</p><div id="b1"></div></div>
+
+<div class="ex"><h3>Блок 2 · Ćw. 2 · Jest ładny krajobraz → nie ma ładnego krajobrazu</h3>
+<p>Правило: «nie ma» + dopełniacz. Прилагательное: -ego / -ej. Существительное: -a / -u / -y / -i.</p><div id="b2"></div></div>
+
+<div class="ex"><h3>Блок 3 · Ćw. 3 · Miasta i kraje</h3>
+<p>Правило: z / ze / do / blisko / nad / zza + название города или моря — в dopełniacz.</p><div id="b3"></div></div>
+
+<div class="ex"><h3>Блок 4 · Ćw. 5 · Liczba mnoga (фото, стр. 70)</h3>
+<p>Правило: в мн. числе смотрите тип существительного. Чередования и -ów / -i / -y / -Ø.</p><div id="b4"></div></div>
+
+<div class="ex"><h3>Блок 5 · Ćw. 31 · Czasowniki z dopełniaczem</h3>
+<p>Правило: chcieć, pragnąć, życzyć, żądać, bać się, brakować, szkoda, wystarczyć, bronić, używać, słuchać — без предлога.</p><div id="b5"></div></div>
+
+<div class="ex"><h3>Блок 6 · Ćw. 32 · Ilość</h3>
+<p>Правило: dużo / mało / kilku / niewielu + мн. (исчисляемые) или ед. (неисчисляемые).</p><div id="b6"></div></div>
+
+<div class="ex"><h3>Блок 7 · Ćw. 4 · To młodzi studenci → nie ma młodych studentów (часть А)</h3>
+<p>Правило: «to …» превращаем в «nie ma …» с dopełniacz мн. для прилагательного и существительного.</p><div id="b7"></div></div>
+
+<div class="ex"><h3>Блок 8 · Ćw. 4 · То же (часть C)</h3>
+<p>Правило: то же самое, но с другими существительными. Обратите внимание на чередования: sala → sal, marchew → marchwi.</p><div id="b8"></div></div>
+
+<div class="ex"><h3>Блок 9 · Ćw. 23 · Dopełniacz po czasowniku zaprzeczonym (o / ó)</h3>
+<p>Правило: из мн. числа — чередование o / ó в корне (groźba → gróźb, rozmowa → rozmów, szkoła → szkół).</p><div id="b9"></div></div>
+
+<div class="ex"><h3>Блок 10 · Ćw. 4 · То же (часть B)</h3><div id="b10"></div></div>
+<div class="ex"><h3>Блок 11 · Ćw. 38 · do / z / od / u</h3><p>Правило: do (куда), z (откуда), od (от кого), u (у кого) + dopełniacz.</p><div id="b11"></div></div>
+<div class="ex"><h3>Блок 12 · Ćw. 39 · do + dopełniacz; na / po + biernik</h3><p>Правило: do + dopełniacz (куда), na + biernik (для чего / что будет), po + biernik (за чем).</p><div id="b12"></div></div>
+<div class="ex"><h3>Блок 13 · Ćw. 49 · dla + dopełniacz</h3><div id="b13"></div></div>
+<div class="ex"><h3>Блок 14 · Ćw. 50 · bez + dopełniacz</h3><div id="b14"></div></div>
+<div class="ex"><h3>Блок 15 · Ćw. 55 · Dopełniacz po przymiotniku (predykat)</h3><p>Правило: bliski, ciekawy, godny, świadomy, pewny, spragniony, syty, winny, żądny и др. + dopełniacz.</p><div id="b15"></div></div>
+<div class="ex"><h3>Блок 16 · Ćw. 25 · Zaimki w dopełniaczu (ja, ty, my, wy)</h3><p>Правило: после przyimków формы другие: ode mnie, od ciebie, do nas, koło mnie. Без предлога: mnie, ciebie, nas, was.</p><div id="b16"></div></div>
+<div class="ex"><h3>Блок 17 · Ćw. 26 · on / ona / oni w dopełniaczu</h3><p>Правило: po przyimkach 3-го лица появляется н-: od niego, u niej, bez nich. Без предлога: go, jej, ich.</p><div id="b17"></div></div>
+<div class="ex"><h3>Блок 18 · Ćw. 40 · Dokąd? Gdzie? do + dopełniacz, na / po + biernik</h3><div id="b18"></div></div>
+<div class="ex"><h3>Блок 19 · Ćw. 42 · u + dopełniacz, w / na + miejscownik</h3><p>Правило: u + dopełniacz (у кого), w + miejscownik (где), na + miejscownik (на мероприятии).</p><div id="b19"></div></div>
+<div class="ex"><h3>Блок 20 · Ćw. 43 · obok / koło / przy / blisko / niedaleko</h3><p>Правило: obok, koło, blisko, niedaleko + dopełniacz (рядом, около). przy + miejscownik — в непосредственной близости или при ком-то.</p><div id="b20"></div></div>
+<div class="ex"><h3>Блок 21 · Ćw. 44 · koło / około + dopełniacz</h3><p>Правило: około — приблизительно (около 20 человек), koło — около (во времени и месте).</p><div id="b21"></div></div>
+<div class="ex"><h3>Блок 22 · Ćw. 45 · do + dopełniacz (назначение, соответствие)</h3><p>Правило: do + dopełniacz — для чего, к чему, с чем сочетается.</p><div id="b22"></div></div>
+<div class="ex"><h3>Блок 23 · Ćw. 41 · z / od / do с людьми и местами</h3><p>Правило: откуда — z / od + dopełniacz, куда — do + dopełniacz. Из учреждения — z, от человека — od.</p><div id="b23"></div></div>
+<div class="ex"><h3>Блок 24 · Ćw. 56 · przymiotnik + dla + dopełniacz</h3><div id="b24"></div></div>
+<div class="ex"><h3>Блок 25 · Ćw. 64 · rzeczowniki odsłowne</h3><p>Правило: глагол → существительное на -nie / -cie / -enie / -ie: jeść → jedzenie, zbudować → zbudowanie. Дальше то же, что и у глагола (dopełniacz).</p><div id="b25"></div></div>
+<div class="ex"><h3>Блок 26 · Ćw. 65 · rzeczownik odsłowny + dopełniacz</h3><div id="b26"></div></div>
+<div class="ex"><h3>Блок 27 · Ćw. 67 · bez + rzeczownik odsłowny (вместо jeśli nie)</h3><p>Правило: «bez» + отглагольное существительное в dopełniacz заменяет придаточное с «jeśli nie»: nie zapłacą → bez zapłaty.</p><div id="b27"></div></div>
+<div class="ex"><h3>Блок 28 · Ćw. 69 · Tekst 1 (dopełniacz w тексте)</h3><div id="b28"></div></div>
+<div class="ex"><h3>Блок 29 · Ćw. 69 · Tekst 2 (dopełniacz в тексте)</h3><div id="b29"></div></div>
+<div class="row">
+  <button class="main" onclick="checkAll()">Проверить всё</button>
+  <button onclick="copyReport(event)">Скопировать результат для Анастасии</button>
+  <button onclick="copyTable(event)">Скопировать таблицу для Таблиц</button>
+</div>
+<div id="report" aria-live="polite"></div>
+
+<footer>
+  <div class="auth">Autor: Anastasiia Vnuk · Między słowami</div>
+  <p class="role">Преподаватель польского языка</p>
+  <div class="soc">
+    <a href="https://www.instagram.com/miedzy_slowami_pl" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>Instagram</a>
+    <a href="https://www.threads.net/@miedzy_slowami_pl" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 11.2c-.5-2.6-2.2-4-4.8-4-2.8 0-4.6 1.8-4.6 4.8s1.8 4.8 4.6 4.8c2.2 0 3.7-1.1 3.8-3"/></svg>Threads</a>
+    <a href="https://t.me/+48693462466" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4 3 11l6 2 2 6 3-4 5 4z"/></svg>Telegram 693462466</a>
+  </div>
+</footer>
+</div>
+
+<script>
+const BLOCKS = {
+b1: [
+["Lubię absurd → nie lubię ___","absurdu"],["Gram jazz → nie gram ___","jazzu"],["Zapisałem telefon → nie zapisałem ___","telefonu"],["Lubię rock → nie lubię ___","rocka"],["Połamałem transformator → nie połamałem ___","transformatora"],["Napisałem adres → nie napisałem ___","adresu"],["Uprawiam aerobik → nie uprawiam ___","aerobiku"],["Przeczytałem akapit → nie przeczytałem ___","akapitu"],["Widziałem telegraf → nie widziałem ___","telegrafu"],["Piję alkohol → nie piję ___","alkoholu"],["Dostałem order → nie dostałem ___","orderu"],["Namalowałem afisz → nie namalowałem ___","afiszu"],["Wyczyściłem bagażnik → nie wyczyściłem ___","bagażnika"],["Znalazłem młotek → nie znalazłem ___","młotka"],["Naostrzyłem nóż → nie naostrzyłem ___","noża"],["Kupiłem komputer → nie kupiłem ___","komputera"],["Zgubiłem ołówek → nie zgubiłem ___","ołówka"],["Naprawiłem mikroskop → nie naprawiłem ___","mikroskopu"],["Wyrzuciłem aparat → nie wyrzuciłem ___","aparatu"],["Sprzedałem długopis → nie sprzedałem ___","długopisu"],["Obieram ziemniak → nie obieram ___","ziemniaka"],["Badam mikrofon → nie badam ___","mikrofonu"],["Robię stolik → nie robię ___","stolika"],["Słyszę strumyk → nie słyszę ___","strumyka"],["Mam paluch → nie mam ___","palucha"],["Zbudowaliśmy dworzec → nie zbudowaliśmy ___","dworca"],["Zgromadziliśmy surowiec → nie zgromadziliśmy ___","surowca"],["Otrzymałem medal → nie otrzymałem ___","medalu"],["Jadłem owoc → nie jadłem ___","owocu"],["Lubimy wrzesień → nie lubimy ___","września"],["Wytarłem nos → nie wytarłem ___","nosa"],["Przyniosłem piasek → nie przyniosłem ___","piasku"],["Jem barszcz → nie jem ___","barszczu"],["Słyszę hałas → nie słyszę ___","hałasu"],["Mam pomysł → nie mam ___","pomysłu"],["Zbadałem żołądek → nie zbadałem ___","żołądka"],["Odmierzyłem metr → nie odmierzyłem ___","metra"],["Rozumiem neologizm → nie rozumiem ___","neologizmu"],["Zdałem egzamin → nie zdałem ___","egzaminu"]
+],
+b2: [
+["Jest miękki koc → nie ma ___","miękkiego koca"],["Jest smalec wieprzowy → nie ma ___","smalcu wieprzowego"],["Jest świąteczny piątek → nie ma ___","świątecznego piątku"],["Jest piękny kraj → nie ma ___","pięknego kraju"],["Jest wspaniały zwyczaj → nie ma ___","wspaniałego zwyczaju"],["Jest gorący lipiec → nie ma ___","gorącego lipca"],["Jest trzeci miesiąc → nie ma ___","trzeciego miesiąca"],["Jest trudny tydzień → nie ma ___","trudnego tygodnia"],["Jest suchy październik → nie ma ___","suchego października"],["Jest twardy skrawek → nie ma ___","twardego skrawka"],["Jest większy odcinek → nie ma ___","większego odcinka"],["Jest spory kawałek → nie ma ___","sporego kawałka"],["Jest brudny żużel → nie ma ___","brudnego żużla"],["Jest słony pot → nie ma ___","słonego potu"],["Jest ogromny obóz → nie ma ___","ogromnego obozu"],["Jest smaczny drób → nie ma ___","smacznego drobiu"],["Jest trzeci czwartek → nie ma ___","trzeciego czwartku"],["Jest wilgotny listopad → nie ma ___","wilgotnego listopada"],["Jest kamienny ułamek → nie ma ___","kamiennego ułamka"],["Jest pszczeli rój → nie ma ___","pszczelego roju"],["Jest gęsty las → nie ma ___","gęstego lasu"],["Jest szybki bieg → nie ma ___","szybkiego biegu"],["Jest głęboki sen → nie ma ___","głębokiego snu"],["Jest mocny nałóg → nie ma ___","mocnego nałogu"],["Jest letni grzmot → nie ma ___","letniego grzmotu"],["Jest stary tramwaj → nie ma ___","starego tramwaju"],["Jest nowoczesny hotel → nie ma ___","nowoczesnego hotelu"],["Jest szklany żyrandol → nie ma ___","szklanego żyrandola"],["Jest mroźny grudzień → nie ma ___","mroźnego grudnia"],["Jest helikopter wojskowy → nie ma ___","wojskowego helikoptera"],["Jest czarny parasol → nie ma ___","czarnego parasola"],["Jest nowy dolar → nie ma ___","nowego dolara"],["Jest spokojny walc → nie ma ___","spokojnego walca"],["Jest czerwony fiat → nie ma ___","czerwonego fiata"],["Jest teatr narodowy → nie ma ___","teatru narodowego"],["Jest zniszczony samochód → nie ma ___","zniszczonego samochodu"],["Jest mistrzowski wizerunek → nie ma ___","mistrzowskiego wizerunku"],["Jest najlepszy sposób → nie ma ___","najlepszego sposobu"],["Jest logiczny rachunek → nie ma ___","logicznego rachunku"],["Jest atrakcyjny film → nie ma ___","atrakcyjnego filmu"],["Jest artykuł naukowy → nie ma ___","artykułu naukowego"],["Jest ogromny akademik → nie ma ___","ogromnego akademika"],["Jest łagodny charakter → nie ma ___","łagodnego charakteru"],["Jest drewniany kredens → nie ma ___","drewnianego kredensu"],["Jest okrągły stół → nie ma ___","okrągłego stołu"],["Jest ultranowoczesny telewizor → nie ma ___","ultranowoczesnego telewizora"],["Jest kolorowy dywan → nie ma ___","kolorowego dywanu"],["Jest wygodny chodnik → nie ma ___","wygodnego chodnika"],["Jest metalowy zlewozmywak → nie ma ___","metalowego zlewozmywaka"],["Jest starożytny piec → nie ma ___","starożytnego pieca"],["Jest wesoły wtorek → nie ma ___","wesołego wtorku"],["Jest szary długopis → nie ma ___","szarego długopisu"],["Jest pojemny garnek → nie ma ___","pojemnego garnka"],["Jest czysty czajnik → nie ma ___","czystego czajnika"],["Jest pachnący szampon → nie ma ___","pachnącego szamponu"],["Jest tort czekoladowy → nie ma ___","tortu czekoladowego"],["Jest ogromny majątek → nie ma ___","ogromnego majątku"],["Jest żółty ser → nie ma ___","żółtego sera"],["Jest biały cukier → nie ma ___","białego cukru"],["Jest prywatny autobus → nie ma ___","prywatnego autobusu"],["Jest długi pociąg → nie ma ___","długiego pociągu"]
+],
+b3: [
+["Twoja matka pochodziła z ___ (Kraków)","Krakowa"],["Jej ojciec pochodził ze ___ (Lwów)","Lwowa"],["Zbudowano port nad ___ (Bałtyk)","Bałtykiem|Bałtyku"],["Z ___ (Wiedeń) pojechałem do Monachium","Wiednia"],["Zza ___ (Dniepr) nadciągały chmury","Dniepru"],["Wszystkie drogi prowadzą do ___ (Rzym)","Rzymu"],["Kraj ten leżał na przeciwległym krańcu ___ (Pacyfik)","Pacyfiku"],["Ustaliliśmy, że ktoś ma pojechać do ___ (Gdańsk)","Gdańska"],["Przyjeżdża do nas czasem z ___ (Paryż)","Paryża"],["Słonimski wrócił z ___ (Londyn) do Polski","Londynu"]
+],
+b4: [
+["Napisałem do dwóch najbardziej obrażonych ___ (pani)","pań"],["Tych ___ (historia) są tysiące.","historii"],["Znam masę różnych ___ (ciocia), które nie mają dzieci.","cioć"],["Świadczą o tym opisy ówczesnych ___ (bitwa).","bitew"],["W tekstach tych ___ (pieśń) często przewijają się wątki ojczyzny.","pieśni"],["Nie ma ___ (mysz) w mym domeczku.","myszy"],["W swoim malarstwie wpływy ___ (idea) kubistycznych.","idei"],["I dlaczego tylko ja spośród ___ (kolega) dźwigam to wszystko?","kolegów"],["Teraz nie trzeba było lękać się ___ (pies).","psów"],["A więc do zobaczenia i wesołych ___ (święto).","świąt"],["Dyrekcje mogą zorganizować taki front ___ (robot).","robotów"],["Bo jednak gdzieś wyjadę na parę ___ (dzień).","dni"],["Dwie ciemne sylwetki ___ (koń) wspinają się w górę stoku.","koni"],["Na świeżo naostrzonym nożu były jego odciski ___ (palec).","palców"],["Nic tu nie zrobimy bez specjalistycznych ___ (narzędzie).","narzędzi"],["Już wszyscy wiemy, że palenie jest powodem wielu ___ (choroba).","chorób"],["Tylko cienie ___ (drzewo) pełzły powoli na wschód.","drzew"],["Rozmieszczenie lądów i ___ (morze) wpływa na zmiany pokrywy lodowej.","mórz"],["Do ___ (ucho) docierało parskanie koni.","uszu"],["Gdy skończyła studia, stracił ją z ___ (oko).","oka"],["Kelnerkom wszystko leciało z ___ (ręka).","rąk"],["Dzieliła świat na ___ (przyjaciel) i wrogów.","przyjaciół"],["Fala ___ (turysta) rusza ku granicy niemieckiej.","turystów"],["W ciszy usłyszeli śmiech ___ (dziewczę) za ścianą.","dziewcząt"],["Nie znam ___ (zwyczaj) tych ludzi.","zwyczajów"],["Zaczął wyciągać z ___ (szafa) wszystko, co w nich było.","szaf"],["W chlewie chowało się stadko ___ (świnia).","świń"],["Chleb wożono z ___ (piekarnia) w nocy.","piekarni"],["Pisałam protokoły z ___ (zebranie) i inne sprawozdania.","zebrań"]
+],
+b5: [
+["Chcę ___, ___, ___","spokoju","zrozumienia","twojego dobra"],["Pragniemy ___, ___, ___","miłości","szacunku","spokojnego życia"],["Żądamy ___, ___, ___","sprawiedliwości","porządku","wysokich zarobków"],["Żal mi ___, ___, ___","brata","kolegi","ostatnich wakacji"],["Życzę wam ___, ___, ___","zdrowia","powodzenia","długiego życia"],["Domagamy się ___, ___, ___","opieki","uczciwości","sprawiedliwych sądów"],["Boimy się ___, ___, ___","życia","śmierci","groźnych chorób"],["Wystarczy nam ___, ___, ___","siły","pieniędzy","dobrej woli"],["Brak im ___, ___, ___","kultury","wychowania","dobrego smaku"],["Spróbujemy ___, ___, ___","perswazji","negocjacji","twojego tortu"],["Szkoda ___, ___, ___","czasu","zdrowia","twoich nerwów"],["Używamy ___, ___, ___","komputera","kalkulatora","tej maszyny"],["Bronimy ___, ___, ___","majątku","ojczyzny","swoich poglądów"],["Słuchamy ___, ___, ___","radia","audycji","nowych wiadomości"],["Udzielamy ___, ___, ___","pożyczki","pomocy","dobrych rad"]
+],
+b6: [
+["W szkole jest dużo ___ (dziecko)","dzieci"],["W auli jest mało ___ (student)","studentów"],["Na półce jest parę ___ (gazeta)","gazet"],["W poczekalni jest mało ___ (pasażer)","pasażerów"],["U lekarza jest dużo ___ (pacjent)","pacjentów"],["W lodówce jest mało ___ (masło)","masła"],["W tej fabryce jest kilku ___ (cudzoziemiec)","cudzoziemców"],["W sklepie było niewielu ___ (klient)","klientów"],["Mamy dużo ___ (owoc)","owoców"],["Wypiliśmy dużo ___ (piwo)","piwa"]
+],
+b7: [
+["To dobre stypendia → nie ma ___","dobrych stypendiów"],["To ciężkie żelazka → nie ma ___","ciężkich żelazek"],["To soczyste jabłka → nie ma ___","soczystych jabłek"],["To cuchnące wysypiska → nie ma ___","cuchnących wysypisk"],["To sympatyczne zwierzęta → nie ma ___","sympatycznych zwierząt"],["To prawdziwe twierdzenia → nie ma ___","prawdziwych twierdzeń"],["To wilcze legowiska → nie ma ___","wilczych legowisk"],["To trudne pytania → nie ma ___","trudnych pytań"],["To głębokie jeziora → nie ma ___","głębokich jezior"],["To słodkie ciastka → nie ma ___","słodkich ciastek"],["To muzea przyrodnicze → nie ma ___","muzeów przyrodniczych"],["To twoje zdania → nie ma ___","twoich zdań"],["To imiona słowiańskie → nie ma ___","słowiańskich imion"],["To kurze jajka → nie ma ___","kurzych jajek"],["To wielkie miasta → nie ma ___","wielkich miast"],["To drewniane biurka → nie ma ___","drewnianych biurek"]
+],
+b8: [
+["To wielkie sale → nie ma ___","wielkich sal"],["To długie rozmowy → nie ma ___","długich rozmów"],["To ładne kobiety → nie ma ___","ładnych kobiet"],["To świeże marchwie → nie ma ___","świeżej marchwi"],["To najnowsze pralki → nie ma ___","najnowszych pralek"],["To szkoły podstawowe → nie ma ___","szkół podstawowych"],["To twoje siostry → nie ma ___","twoich sióstr"],["To wanny ceramiczne → nie ma ___","ceramicznych wanien"],["To biblioteki publiczne → nie ma ___","publicznych bibliotek"],["To ciekawe książki → nie ma ___","ciekawych książek"],["To nowe twarze → nie ma ___","nowych twarzy"],["To wystawne sukienki → nie ma ___","wystawnych sukienek"],["To ładne żony → nie ma ___","ładnych żon"],["To włoskie aktorki → nie ma ___","włoskich aktorek"],["To ciemne noce → nie ma ___","ciemnych nocy"],["To skórzane walizki → nie ma ___","skórzanych walizek"],["To nieznane osoby → nie ma ___","nieznanych osób"],["To mocne opony → nie ma ___","mocnych opon"],["To stare dzielnice → nie ma ___","starych dzielnic"],["To tania patelnia → nie ma ___","taniej patelni"],["To starożytne cerkwie → nie ma ___","starożytnych cerkwi"],["To szklane butelki → nie ma ___","szklanych butelek"]
+],
+b9: [
+["Nie boję się twoich ___ (groźba).","gróźb"],["Nie znam tych ___ (osoba).","osób"],["Nie kupuj tych ___ (woda) mineralnych.","wód"],["Mam pięć ___ (siostra).","sióstr"],["Nie lubię takich ___ (ozdoba).","ozdób"],["Musimy nazbierać trochę ___ (jagoda).","jagód"],["Na rzece Wiśle nie ma ___ (zapora).","zapór"],["Nie cierpię takich ___ (rozmowa).","rozmów"],["W tym kraju nie ma dobrych ___ (droga).","dróg"],["W tym mieście nie ma dobrych ___ (szkoła).","szkół"],["Szkoda, że nie mam dwóch ___ (żona).","żon"],["Nie naprawię już tych ___ (opona).","opon"],["Nie pierz tych ___ (zasłona).","zasłon"],["Zakonnice nie zaśpiewały ___ (antyfona).","antyfon"],["W tych kościołach nie ma barokowych ___ (ambona).","ambon"],["Nie znaleziono ___ (korona) królewskich.","koron"],["Nie lubię apodyktycznych ___ (matrona).","matron"],["W książce nie było ostatnich ___ (strona).","stron"],["Dlaczego nie przepędzą tych ___ (wrona)?","wron"],["Nie ma tutaj ___ (tona) śmieci.","ton"]
+],
+b10: [
+["To dziwne kraje → nie ma ___","dziwnych krajów"],["To starsi mężczyźni → nie ma ___","starszych mężczyzn"],["To umiejętni piloci → nie ma ___","umiejętnych pilotów"],["To ogromne pieniądze → nie ma ___","ogromnych pieniędzy"],["To surowi policjanci → nie ma ___","surowych policjantów"],["To zimne miesiące → nie ma ___","zimnych miesięcy"],["To interesujące wiersze → nie ma ___","interesujących wierszy"],["To ukraińscy architekci → nie ma ___","ukraińskich architektów"],["To nowoczesne szpitale → nie ma ___","nowoczesnych szpitali"],["To międzynarodowe konkursy → nie ma ___","międzynarodowych konkursów"],["To nasi sąsiedzi → nie ma ___","naszych sąsiadów"],["To wybitni fachowcy → nie ma ___","wybitnych fachowców"],["To trudne egzaminy → nie ma ___","trudnych egzaminów"],["To najważniejsze problemy → nie ma ___","najważniejszych problemów"],["To skomplikowane aparaty → nie ma ___","skomplikowanych aparatów"],["To małe koty → nie ma ___","małych kotów"]
+],
+b11: [
+["Idę ___ (kino)","do kina"],["Wracam ___ (kino)","z kina"],["Idę ___ (brat)","do brata"],["Wracam ___ (brat)","od brata"],["Byłem ___ (brat)","u brata"],["Jadę ___ (Poznań)","do Poznania"],["Wracam ___ (Poznań)","z Poznania"],["Idę ___ (lekarz)","do lekarza"],["Wracam ___ (lekarz)","od lekarza"],["Byłam ___ (lekarz)","u lekarza"],["Wychodzimy ___ (restauracja)","z restauracji"],["Wchodzimy ___ (restauracja)","do restauracji"],["Wracam ___ (mama)","od mamy"],["Byłam ___ (mama)","u mamy"],["Idziemy ___ (przyjaciel)","do przyjaciela"],["Wracamy ___ (przyjaciel)","od przyjaciela"]
+],
+b12: [
+["Idę ___ kiosku ___ gazety.","do","po"],["Idę ___ piwiarni ___ piwo.","do","po"],["Poszliśmy ___ parku ___ spacer.","do","na"],["Poszłam ___ kina ___ ciekawy film.","do","na"],["Wrócili ___ domu ___ kolację.","do","na"],["Muszę iść ___ dziekanatu ___ zaświadczenie.","do","po"],["Wybieramy się ___ filharmonii ___ koncert.","do","na"],["Wybieram się ___ klubu ___ dyskotekę.","do","na"]
+],
+b13: [
+["Te studia nie są ___ (on)","dla niego"],["Kupiliśmy prezenty ___ (rodzice)","dla rodziców"],["Poświęcił się ___ (dobro rodziny)","dla dobra rodziny"],["Był przyjazny ___ (ludzie)","dla ludzi"],["To są wagony ___ (niepalący)","dla niepalących"],["Robię na drutach ___ (przyjemność)","dla przyjemności"],["Ten widok jest miły ___ (oko)","dla oka"],["To nie jest dowód ___ (sąd)","dla sądu"],["Przynieśliśmy słodycze ___ (dzieci)","dla dzieci"],["Zrób to ___ (święty spokój)","dla świętego spokoju"],["Egzamin był za trudny ___ (studenci)","dla studentów"],["Ten termin jest dogodny ___ (my)","dla nas"],["Ta droga jest niebezpieczna ___ (niedoświadczeni kierowcy)","dla niedoświadczonych kierowców"],["Decyzja dyrektora była niewygodna ___ (pracownicy)","dla pracowników"]
+],
+b14: [
+["Nie lubię kawy ___ (śmietanka)","bez śmietanki"],["Nikt nie jest ___ (wada)","bez wad"],["Ta zupa jest ___ (smak)","bez smaku"],["To jest człowiek ___ (poczucie humoru)","bez poczucia humoru"],["Dostał się na studia ___ (egzamin wstępny)","bez egzaminu wstępnego"]
+],
+b15: [
+["Całe życie był aktywny i ciekawy ___ (świat)","świata"],["Ten człowiek jest godny ___ (podziw)","podziwu"],["Jestem spragniony ___ (spokój)","spokoju"],["Byliśmy syci ___ (wrażenia)","wrażeń"],["Człowiek powinien być świadomy ___ (swoje plusy i minusy)","swoich plusów i minusów"],["Dzieci są nieświadome ___ (niebezpieczeństwa)","niebezpieczeństw"],["Nie jestem pewien, czy ta praca warta jest ___ (zachód)","zachodu"],["Był tak bliski ___ (sukces)","sukcesu"],["On zawsze jest niepewny ___ (swoje powodzenie)","swojego powodzenia"]
+],
+b16: [
+["Nie widzieliście ___ dzisiaj wieczorem.","mnie"],["Nie widziałem ___ dzisiaj na zajęciach.","ciebie"],["Nie przerażaj ___ !","mnie"],["Nigdzie nie mogłem ___ znaleźć.","was"],["Nie namawiali ___ do wyjazdu.","nas"],["Nie było ___ w domu po południu.","nas"],["Nie winię ___ za tę pomyłkę.","ciebie"],["Nie było ___ na tym zebraniu.","mnie"],["Nie zrozumieliśmy ___ jak należy.","was"],["Wczoraj nie dostałem listu od ___.","ciebie"],["Kolega nie pożyczył ode ___ stu złotych.","mnie"],["On nie mieszka koło ___ .","mnie"],["Nie skorzystam z tej książki od ___ .","ciebie"],["Nie siedziałem w kinie obok ___ .","was"],["Nie będziesz dzisiaj jeść u ___ obiadu?","nas"],["Nie przychodźcie do ___ dziś wieczorem.","nas"],["Nie mamy do ___ żalu.","was"],["Nie siadaj obok ___ !","mnie"],["Nie napisałem do ___ żadnego listu.","ciebie"]
+],
+b17: [
+["Spotkaliście Marka? Nie, nie spotkaliśmy ___.","go"],["Widziałaś Agatę? Nie, nie widziałam ___.","jej"],["Znasz Adama i Marka? Nie, nie znam ___.","ich"],["Znacie Nowakowskich? Nie, nie znamy ___.","ich"],["Spotkałeś sąsiadów? Nie, nie spotkałem ___.","ich"],["Znasz Ewę i Krysię? Nie, nie znam ___.","ich"],["Zaprosimy Basię? Nie, nie zaprosimy ___.","jej"],["Przeprosisz kolegę? Nie, nie przeproszę ___.","go"],["Zapytasz kolegów? Nie, nie zapytam ___.","ich"],["Spotkałaś Zbyszka z Haliną? Nie, nie spotkałam ___.","ich"],["Wracam od ___ .","niego"],["Nie widzieliśmy ___ w pracy.","ich"],["Nie spotkałem ___ w mieście.","niego"],["Nie było ___ w domu.","ich"],["Nie znalazłem ___ w parku.","jej"],["Bez ___ nie byłoby świąt.","niej"],["Zawsze siedzę obok ___ .","niego"],["Oprócz ___ nikt nie przyszedł.","nich"],["Pożyczę od ___ pieniędzy.","nich"],["Zatrzymam się u ___ w domu.","niego"]
+],
+b18: [
+["Dokąd wyjeżdżasz? Do ___ na ___.","Zakopanego","narty"],["Gdzie idziesz? Do ___ po ___.","sklepu","proszek do prania"],["Gdzie pójdziesz w niedzielę? Do ___ na ___.","mamy","urodziny"],["Gdzie pójdziemy w sobotę? Do ___ na ___.","klubu","dyskotekę"],["Dokąd się tak śpieszycie? Do ___ na ___.","szkoły","lekcje"],["Dokąd pojedziecie na wakacje? Do ___ na ___.","Francji","Riwierę"],["Gdzie ona idzie? Do ___ po ___.","apteki","lekarstwo"],["Gdzie idziesz po zajęciach? Do ___ na ___.","akademika","kolację"],["Gdzie pójdziemy po południu? Do ___ na ___.","muzeum","wystawę"],["Gdzie on wyjeżdża? Do ___ na ___.","Warszawy","konferencję"]
+],
+b19: [
+["Byłem ___ lekarza na ___.","u","badaniach"],["Sekretarka była ___ dyrektora na ___.","u","konferencji"],["Biblioteka jest ___ ojca w ___.","u","gabinecie"],["Wakacje spędziliśmy ___ krewnych na ___.","u","wsi"],["Byliśmy ___ sąsiada na ___.","u","przyjęciu"],["W czasie ferii byłem ___ przyjaciela w ___.","u","Katowicach"],["Koledzy byli ___ mnie na ___.","u","obiedzie"],["Byliśmy ___ rodziców na ___.","u","imieninach"],["Oni byli ___ teściów na ___.","u","rocznicy ślubu"],["Zatrzymaliśmy się ___ Kowalskich w ___.","u","Krynicy"],["Byliśmy ___ rektora w ___.","u","biurze"],["Byłam ___ nauczycielki w ___.","u","domu"],["Spotkaliśmy się ___ kolegi w ___.","u","mieszkaniu"]
+],
+b20: [
+["Rozmowa odbyła się ___ świadkach.","przy"],["Siedzieliśmy ___ stołu.","obok|koło|blisko|niedaleko"],["Szafa stała ___ biurka.","obok|koło|blisko|niedaleko"],["Przechodziłem ___ cmentarza.","koło|obok|blisko|niedaleko"],["Przychodnia jest ___ ulicy Garbarskiej.","blisko|niedaleko|koło|obok"],["Spotkaliśmy się ___ szkoły.","koło|obok|blisko|niedaleko"],["Mieszkam ___ poczty.","koło|obok|blisko|niedaleko"],["Mieszkam ___ matce.","przy"],["Zawsze siedzę ___ niej.","obok|koło"],["Przystanek autobusowy jest ___ dworca.","blisko|niedaleko|koło|obok"],["Kasy biletowe są ___ wejścia.","koło|obok|blisko|niedaleko"],["Zatrzymałem taksówkę ___ banku.","koło|obok|blisko|niedaleko"],["Restauracja jest ___ hotelu.","obok|koło|blisko|niedaleko"]
+],
+b21: [
+["Pojedziemy na urlop ___ dwudziestego lipca.","około|koło"],["W tej sesji mam ___ trzech egzaminów.","około|koło"],["On zwykle budzi się dopiero ___ południa.","koło|około"],["Często chodzimy spać ___ północy.","koło|około"],["Ona może mieć ___ pięćdziesięciu lat.","około|koło"],["On może wypić ___ pięciu piw dziennie.","około|koło"],["Odwiedzimy was ___ Nowego Roku.","koło|około"],["Spotkajmy się ___ siódmej.","koło|około"]
+],
+b22: [
+["Mogłabyś kupić nici i pastę ___ zębów.","do"],["Nie dawaj więcej cukru ___ tej konfitury.","do"],["Wlej trochę mleka ___ kawy.","do"],["Lubię pić kawę ___ słodyczy.","do"],["To są łyżeczki ___ owoców.","do"],["Ten krawat nie pasuje ___ tej koszuli.","do"],["Te kieliszki są ___ wina, a tamte ___ koniaku.","do","do"]
+],
+b23: [
+["(Kraków, Katowice): ___ ___ ___ ___ jest już autostrada.","Z","Krakowa","do","Katowic"],["(dom, miejsce pracy): ___ ___ ___ ___ mam tylko 5 minut piechotą.","Od","domu","do","miejsca pracy"],["Był telefon ___ ___ ___ ___. (Marysia, Marek)","od","Marysi","do","Marka"],["Przyniosłem list ___ ___ ___ ___. (Marek, Ewa)","od","Marka","do","Ewy"],["To jest list ___ ___ ___ ___. (ministerstwo, dyrektor)","z","ministerstwa","do","dyrektora"],["(dworzec, centrum): ___ ___ ___ ___ jest tylko 5 minut.","Od","dworca","do","centrum"]
+],
+b24: [
+["Czy sądzisz, że sąd wyda korzystny wyrok dla ___ (skazani)?","skazanych"],["Ten list był bardzo obraźliwy dla ___ (nasz dyrektor).","naszego dyrektora"],["Był niedobry dla ___ (swoja matka).","swojej matki"],["Ten dzień okazał się pamiętny dla ___ (jego kariera).","jego kariery"]
+],
+b25: [
+["jeść słodycze → ___ słodyczy","jedzenie"],["palić papierosy → ___ papierosów","palenie"],["słuchać radia → ___ radia","słuchanie"],["myć auto → ___ auta","mycie"],["pisać referat → ___ referatu","pisanie"],["oglądać telewizję → ___ telewizji","oglądanie"],["dotknąć towar → ___ towaru","dotknięcie"],["załatwić sprawę → ___ sprawy","załatwienie"],["przerwać dyskusję → ___ dyskusji","przerwanie"],["zdjąć z afisza → ___ afisza","zdjęcie"],["rozpocząć inwestycję → ___ inwestycji","rozpoczęcie"],["przyjąć gości → ___ gości","przyjęcie"],["zbudować dom → ___ domu","zbudowanie"],["zachować milczenie → ___ milczenia","zachowanie"],["wychowywać dzieci → ___ dzieci","wychowywanie"],["zatrzeć ślady → ___ śladów","zatarcie"],["utrzeć jabłka → ___ jabłek","utarcie"],["znieść cło → ___ cła","zniesienie"],["wziąć odwet → ___ odwetu","wzięcie"],["zawieźć bagaż → ___ bagażu","zawiezienie"]
+],
+b26: [
+["Otwarcie (nowa restauracja): ___ było niezwykle uroczyste.","nowej restauracji"],["Zmiana (rozkład jazdy): ___ nastąpiła z początkiem października.","rozkładu jazdy"],["Wyjazd (ojciec): ___ był nagły.","ojca"],["Przyjazd (goście): ___ był w sobotę.","gości"],["Pisanie (praca magisterska): ___ zajęło mi rok.","pracy magisterskiej"],["Czytanie (książka): ___ zajmuje dużo czasu.","książki"]
+],
+b27: [
+["Nie wypije kawy, jeżeli nie posłodzi → Nie wypije kawy ___.","bez posłodzenia"],["Nie zrozumieją, jeżeli się im nie wytłumaczy → Nie zrozumieją ___.","bez wytłumaczenia"],["Nie wyjadą z hotelu, jeśli nie zapłacą → Nie wyjadą z hotelu ___.","bez zapłaty"],["Nie posprząta, jeżeli się go nie zmusi → Nie posprząta ___.","bez zmuszenia"],["Nie zaśnie, jeśli nie opowiesz jej bajki → Nie zaśnie ___.","bez opowiedzenia bajki"],["Nie przestanie się źle zachowywać, jeśli go nie upomnisz → Nie przestanie się źle zachowywać ___.","bez upomnienia"],["Nie zaśnie, jeżeli nie zażyje proszku na sen → Nie zaśnie ___.","bez zażycia proszku na sen"],["Nie uspokoi się, jeśli nie zapali papierosa → Nie uspokoi się ___.","bez zapalenia papierosa"],["Nie zaczniemy występu, jeśli nie uspokoicie sali → Nie zaczniemy występu ___.","bez uspokojenia sali"],["Nie zje, jeśli mu nie posolisz tej zupy → Nie zje ___.","bez posolenia tej zupy"],["Nie zadzwoni, jeśli jej nie poprosisz → Nie zadzwoni ___.","bez poproszenia"]
+],
+b28: [
+["Mieszkamy w akademiku ___ (Akademia Górniczo-Hutnicza).","Akademii Górniczo-Hutniczej"],["Komunikacja do ___ (miasteczko) jest bardzo dobra.","miasteczka"],["Można dojechać do ___ (ulica Piastowska).","ulicy Piastowskiej"],["Piechotą jest tylko ___ (10, minuty).","dziesięciu minut"],["Z ___ (druga strona) można skorzystać.","drugiej strony"],["Można jechać z ___ (kilka autobus).","kilku autobusów"],["Dojechać do ___ (skrzyżowanie) można tramwajem.","skrzyżowania"]
+],
+b29: [
+["Andrzej pochodzi z ___ (mała wieś) niedaleko ___ (Zakopane).","małej wsi","Zakopanego"],["Andrzej często jeździ do ___ (swoi, starsi rodzice).","swoich, starszych rodziców"],["Nie ma ___ (rodzeństwo).","rodzeństwa"],["Codziennie rano czegoś szuka: ___ (skarpetki), ___ (pasek), ___ (buty).","skarpetek","paska","butów"],["W łazience nie może znaleźć ___ (pasta do zębów).","pasty do zębów"],["Nie może znaleźć ___ (swój ręcznik).","swojego ręcznika"],["Ubrania chowam do ___ (szafa).","szafy"],["Rzeczy osobiste do ___ (stolik nocny).","stolika nocnego"]
+]
+};
+
+const TITLES={b1:"Блок 1 · Ćw.1",b2:"Блок 2 · Ćw.2",b3:"Блок 3 · Miasta",b4:"Блок 4 · Ćw.5 (мн.)",b5:"Блок 5 · Ćw.31",b6:"Блок 6 · Ćw.32",b7:"Блок 7 · Ćw.4 (А)",b8:"Блок 8 · Ćw.4 (C)",b9:"Блок 9 · Ćw.23 (o/ó)",b10:"Блок 10 · Ćw.4 (B)",b11:"Блок 11 · Ćw.38",b12:"Блок 12 · Ćw.39",b13:"Блок 13 · Ćw.49 (dla)",b14:"Блок 14 · Ćw.50 (bez)",b15:"Блок 15 · Ćw.55",b16:"Блок 16 · Ćw.25",b17:"Блок 17 · Ćw.26",b18:"Блок 18 · Ćw.40",b19:"Блок 19 · Ćw.42",b20:"Блок 20 · Ćw.43",b21:"Блок 21 · Ćw.44",b22:"Блок 22 · Ćw.45",b23:"Блок 23 · Ćw.41",b24:"Блок 24 · Ćw.56",b25:"Блок 25 · Ćw.64",b26:"Блок 26 · Ćw.65",b27:"Блок 27 · Ćw.67",b28:"Блок 28 · Ćw.69 (т.1)",b29:"Блок 29 · Ćw.69 (т.2)"};
+
+const WHY={
+b1:"nie + dopełniacz: мужской неодушевлённый даёт -u для транспорта, абстракций, жидкостей, собирательных и дней недели; -a для месяцев, спорта, танцев, посуды, инструментов, фруктов и валют. Сомневаетесь — смотрите списки в теории.",
+b2:"«nie ma» + dopełniacz. Прилагательное: м. и ср. р. -ego, ж. р. -ej. Существительное — по тем же правилам, что в блоке 1. Сначала определите род.",
+b3:"Названия городов и стран после z / ze / do / nad / zza / blisko ставятся в dopełniacz: Kraków → Krakowa, Wiedeń → Wiednia, Bałtyk → Bałtyku.",
+b4:"Мн. dopełniacz: -ów (твёрдые мужские), -i (мягкие и -b, -p, -w), -y (функционально мягкие). Женские -a → -Ø с вставным e (ruchome e), чередования o/ó, e/Ø.",
+b5:"Эти глаголы требуют dopełniacz без предлога: chcieć, życzyć, bać się, brakować, potrzebować и др. Окончание зависит от рода и числа слова.",
+b6:"dużo / mało / kilku / niewielu с мн. числом у исчисляемых (dzieci, studentów). С неисчисляемыми — ед. число: masła, cukru.",
+b7:"«nie ma» + мн. dopełniacz: прилагательное -ych / -ich; существительное -ów / -i / -y / -Ø (см. блок 4).",
+b8:"То же, что в блоке 7. Смотрите вставное e (żelazko → żelazek) и чередования (sala → sal, marchew → marchwi).",
+b9:"Мн. dopełniacz с чередованием o/ó в корне: groźba → gróźb, szkoła → szkół, droga → dróg.",
+b10:"То же, что в блоке 7: прилагательное -ych / -ich, существительное -ów / -i / -y / -Ø.",
+b11:"do (куда), z (откуда), od (от человека), u (у человека) + dopełniacz. Выбирайте по смыслу: движение или нахождение.",
+b12:"do + dopełniacz — куда идём. po / na + biernik — за чем или для чего: po gazetę, na koncert.",
+b13:"dla + dopełniacz — для кого или для чего. Местоимения: dla niego, dla nich.",
+b14:"bez + dopełniacz — без чего. «Без + отглагольное существительное» — см. блок 27.",
+b15:"Прилагательное в роли сказуемого требует dopełniacz: bliski, godny, świadomy, pewny, spragniony, syty и др.",
+b16:"После предлога местоимения принимают форму: ode mnie, od ciebie, do nas. Без предлога: mnie, ciebie, nas, was.",
+b17:"После предлога у 3-го лица добавляется н-: od niego, u niej, bez nich. Без предлога: go, jej, ich.",
+b18:"do + dopełniacz (куда), po / na + biernik (за чем, для чего): do sklepu po proszek.",
+b19:"u + dopełniacz (у кого), w + miejscownik (где), na + miejscownik (на мероприятии).",
+b20:"obok, koło, blisko, niedaleko + dopełniacz (рядом). przy + miejscownik — при ком-то или в непосредственной близости.",
+b21:"około — приблизительно (około 20). koło — около во времени и месте (koło siódmej). Иногда подходят оба.",
+b22:"do + dopełniacz — для чего, к чему, с чем сочетается: do zębów, do kawy.",
+b23:"z — из учреждения или места, od — от человека или точки, do — куда. Все три с dopełniacz.",
+b24:"przymiotnik + dla + dopełniacz (для кого): dla skazanych, dla naszego dyrektora. Окончание: -ych / -ich мн., -ego м. и ср., -ej ж.",
+b25:"Отглагольное существительное образуется от глагола: jeść → jedzenie, zbudować → zbudowanie. Это не глагол и не инфинитив.",
+b26:"Отглагольное существительное ставится в dopełniacz: nowej restauracji, rozkładu jazdy — окончания как у обычного существительного.",
+b27:"bez + отглагольное существительное в dopełniacz заменяет «jeśli nie» + глагол: nie zapłacą → bez zapłaty.",
+b28:"Существительное после предлога в dopełniacz: z, do, w akademiku. Смотрите род и число по таблице окончаний в теории.",
+b29:"Смотрите тип существительного и предлог (z, do, u). Для мн. числа — таблица окончаний в теории."
+};
+const NOTES2={
+"b2|miękkiego koca":"miękki → miękkiego (-ego, м.р.); koc → koca (м.р., -a).",
+"b2|smalcu wieprzowego":"smalec → smalcu (-u, неодуш.); wieprzowy → wieprzowego (-ego).",
+"b2|świątecznego piątku":"świąteczny → świątecznego (-ego); piątek → piątku (-u, день недели).",
+"b2|pięknego kraju":"piękny → pięknego (-ego); kraj → kraju (-u, по умолчанию).",
+"b2|wspaniałego zwyczaju":"wspaniały → wspaniałego (-ego); zwyczaj → zwyczaju (-u, абстракция).",
+"b2|gorącego lipca":"gorący → gorącego (-ego); lipiec → lipca (-a, месяц).",
+"b2|trzeciego miesiąca":"trzeci → trzeciego (-ego); miesiąc → miesiąca (-a, мужское на -c).",
+"b2|trudnego tygodnia":"trudny → trudnego (-ego); tydzień → tygodnia (ń → n + ia, без -u/-a).",
+"b2|suchego października":"suchy → suchego (-ego); październik → października (-a, месяц).",
+"b2|twardego skrawka":"twardy → twardego (-ego); skrawek → skrawka (-a, вставное e).",
+"b2|większego odcinka":"większy → większego (-ego); odcinek → odcinka (вставное e, -a).",
+"b2|sporego kawałka":"spory → sporego (-ego); kawałek → kawałka (-a, вставное e).",
+"b2|brudnego żużla":"brudny → brudnego (-ego); żużel → żużla (-a, вставное e).",
+"b2|słonego potu":"słony → słonego (-ego); pot → potu (-u, неодуш.).",
+"b2|ogromnego obozu":"ogromny → ogromnego (-ego); obóz → obozu (-u, o → ó в корне).",
+"b2|smacznego drobiu":"smaczny → smacznego (-ego); drób → drobiu (-u, собирательное).",
+"b2|trzeciego czwartku":"trzeci → trzeciego (-ego); czwartek → czwartku (-u, день недели).",
+"b2|wilgotnego listopada":"wilgotny → wilgotnego (-ego); listopad → listopada (-a, месяц).",
+"b2|kamiennego ułamka":"kamienny → kamiennego (-ego); ułamek → ułamka (-a, вставное e).",
+"b2|pszczelego roju":"pszczeli → pszczelego (-ego); rój → roju (-u, ó → o).",
+"b2|gęstego lasu":"gęsty → gęstego (-ego); las → lasu (-u, собирательное).",
+"b2|szybkiego biegu":"szybki → szybkiego (-ego); bieg → biegu (-u).",
+"b2|głębokiego snu":"głęboki → głębokiego (-ego); sen → snu (-u, особая основа).",
+"b2|mocnego nałogu":"mocny → mocnego (-ego); nałóg → nałogu (-u, ó → o).",
+"b2|letniego grzmotu":"letni → letniego (-ego); grzmot → grzmotu (-u).",
+"b2|starego tramwaju":"stary → starego (-ego); tramwaj → tramwaju (-u, транспорт).",
+"b2|nowoczesnego hotelu":"nowoczesny → nowoczesnego (-ego); hotel → hotelu (-u, по умолчанию).",
+"b2|mroźnego grudnia":"mroźny → mroźnego (-ego); grudzień → grudnia (-a, месяц).",
+"b2|wojskowego helikoptera":"wojskowy → wojskowego (-ego); helikopter → helikoptera (-a).",
+"b2|czarnego parasola":"czarny → czarnego (-ego); parasol → parasola (-a, как узус).",
+"b2|nowego dolara":"nowy → nowego (-ego); dolar → dolara (-a, валюта).",
+"b2|spokojnego walca":"spokojny → spokojnego (-ego); walc → walca (-a, танец).",
+"b2|czerwonego fiata":"czerwony → czerwonego (-ego); fiat → fiata (-a, марка авто).",
+"b2|teatru narodowego":"teatr → teatru (-u, по умолчанию); narodowy → narodowego (-ego).",
+"b3|Krakowa":"Kraków → Krakowa: название города в dopełniacz после z / ze.",
+"b3|Lwowa":"Lwów → Lwowa: город после ze (ze Lwowa).",
+"b3|Bałtykiem|Bałtyku":"Bałtyk → Bałtyku: после nad в dopełniacz (nad Bałtykiem — творительный; здесь dopełniacz — Bałtyku).",
+"b3|Wiednia":"Wiedeń → Wiednia: город после z.",
+"b3|Dniepru":"Dniepr → Dniepru: река после zza.",
+"b3|Rzymu":"Rzym → Rzymu: после do.",
+"b3|Pacyfiku":"Pacyfik → Pacyfiku: после na przeciwległym krańcu (w dopełniaczu).",
+"b3|Gdańska":"Gdańsk → Gdańska: после do.",
+"b3|Paryża":"Paryż → Paryża: после z.",
+"b3|Londynu":"Londyn → Londynu: после z.",
+"b10|dziwnych krajów":"dziwny → dziwnych (-ych, мн.); kraj → krajów (-ów).",
+"b10|starszych mężczyzn":"stary → starszych (-ych); mężczyzna → mężczyzn (-Ø, мн.).",
+"b10|umiejętnych pilotów":"umiejętny → umiejętnych (-ych); pilot → pilotów (-ów).",
+"b10|ogromnych pieniędzy":"ogromny → ogromnych (-ych); pieniądze → pieniędzy (-y, мн.).",
+"b10|surowych policjantów":"surowy → surowych (-ych); policjant → policjantów (-ów).",
+"b10|zimnych miesięcy":"zimny → zimnych (-ych); miesiąc → miesięcy (-y, ą → ę).",
+"b10|interesujących wierszy":"interesujący → interesujących (-ych); wiersz → wierszy (-y, мягкий).",
+"b10|ukraińskich architektów":"ukraiński → ukraińskich (-ich, после k); architekt → architektów (-ów).",
+"b10|nowoczesnych szpitali":"nowoczesny → nowoczesnych (-ych); szpital → szpitali (-i).",
+"b10|międzynarodowych konkursów":"międzynarodowy → międzynarodowych (-ych); konkurs → konkursów (-ów).",
+"b10|naszych sąsiadów":"nasz → naszych (-ych); sąsiad → sąsiadów (-ów).",
+"b10|wybitnych fachowców":"wybitny → wybitnych (-ych); fachowiec → fachowców (-ów).",
+"b10|trudnych egzaminów":"trudny → trudnych (-ych); egzamin → egzaminów (-ów).",
+"b10|najważniejszych problemów":"najważniejszy → najważniejszych (-ych); problem → problemów (-ów).",
+"b10|skomplikowanych aparatów":"skomplikowany → skomplikowanych (-ych); aparat → aparatów (-ów).",
+"b10|małych kotów":"mały → małych (-ych); kot → kotów (-ów).",
+"b7|dobrych stypendiów":"dobry → dobrych (-ych); stypendium → stypendiów (-ów, ср.р. на -ium).",
+"b7|ciężkich żelazek":"ciężki → ciężkich (-ich, после k); żelazko → żelazek (вставное e).",
+"b7|soczystych jabłek":"soczysty → soczystych (-ych); jabłko → jabłek (вставное e).",
+"b7|cuchnących wysypisk":"cuchnący → cuchnących (-ących); wysypisko → wysypisk (вставное i/Ø).",
+"b7|sympatycznych zwierząt":"sympatyczny → sympatycznych (-ych); zwierzę → zwierząt (ę → ą).",
+"b7|prawdziwych twierdzeń":"prawdziwy → prawdziwych (-ych); twierdzenie → twierdzeń (-ń, ie → Ø).",
+"b7|wilczych legowisk":"wilczy → wilczych (-ych); legowisko → legowisk (-isko → -isk).",
+"b7|trudnych pytań":"trudny → trudnych (-ych); pytanie → pytań (-ie → -ań).",
+"b7|głębokich jezior":"głęboki → głębokich (-ich, после k); jezioro → jezior (-o → Ø).",
+"b7|słodkich ciastek":"słodki → słodkich (-ich, после k); ciastko → ciastek (вставное e).",
+"b7|muzeów przyrodniczych":"muzeum → muzeów (-um → -ów); przyrodniczy → przyrodniczych (-ych).",
+"b7|twoich zdań":"twój → twoich (-ich); zdanie → zdań (-ie → -ań).",
+"b7|słowiańskich imion":"słowiański → słowiańskich (-ich, после k); imię → imion (ię → io).",
+"b7|kurzych jajek":"kurzy → kurzych (-ych); jajko → jajek (вставное e).",
+"b7|wielkich miast":"wielki → wielkich (-ich, после k); miasto → miast (-o → Ø).",
+"b7|drewnianych biurek":"drewniany → drewnianych (-ych); biurko → biurek (вставное e)."
+};
+const NOTES={
+"b9:1":"groźba → gróźb: ж.р. на -a → -Ø, корневое o → ó.",
+"b9:2":"osoba → osób: ж.р. на -a → -Ø, o → ó.",
+"b9:3":"woda → wód: ж.р. на -a → -Ø, o → ó (mineralnych wód).",
+"b9:4":"siostra → sióstr: ж.р. на -a → -Ø, o → ó.",
+"b9:5":"ozdoba → ozdób: ж.р. на -a → -Ø, o → ó.",
+"b9:6":"jagoda → jagód: ж.р. на -a → -Ø, o → ó.",
+"b9:7":"zapora → zapór: ж.р. на -a → -Ø, o → ó.",
+"b9:8":"rozmowa → rozmów: ж.р. на -a → -Ø, o → ó.",
+"b9:9":"droga → dróg: ж.р. на -a → -Ø, o → ó.",
+"b9:10":"szkoła → szkół: ж.р. на -a → -Ø, o → ó.",
+"b9:11":"żona → żon: ж.р. на -a → -Ø, БЕЗ ó (исключение из второй группы).",
+"b9:12":"opona → opon: ж.р. на -a → -Ø, без ó (вторая группа «ale»).",
+"b9:13":"zasłona → zasłon: ж.р. на -a → -Ø, без ó.",
+"b9:14":"antyfona → antyfon: ж.р. на -a → -Ø, без ó.",
+"b9:15":"ambona → ambon: ж.р. на -a → -Ø, без ó.",
+"b9:16":"korona → koron: ж.р. на -a → -Ø, без ó (o остаётся o).",
+"b9:17":"matrona → matron: ж.р. на -a → -Ø, без ó.",
+"b9:18":"strona → stron: ж.р. на -a → -Ø, без ó.",
+"b9:19":"wrona → wron: ж.р. на -a → -Ø, без ó.",
+"b9:20":"tona → ton: ж.р. на -a → -Ø, без ó.",
+"b8:2":"rozmowa → rozmów: ж.р. на -a → -Ø, o → ó.",
+"b8:3":"kobieta → kobiet: ж.р. на -a → -Ø, без чередования.",
+"b8:5":"pralka → pralek: ж.р. на -ka → -ek (вставное e).",
+"b8:6":"szkoła → szkół: ж.р., o → ó.",
+"b8:7":"siostra → sióstr: ж.р., o → ó.",
+"b8:8":"wanna → wanien: ж.р. на -a → -ien (вставное e).",
+"b8:9":"biblioteka → bibliotek: ж.р. на -a → -Ø, вставное e.",
+"b8:10":"książka → książek: ж.р. на -ka → -ek (вставное e).",
+"b8:11":"twarz → twarzy: ж.р. на мягкую согласную, dopełniacz -y.",
+"b8:12":"sukienka → sukienek: ж.р. на -ka → -ek (вставное e).",
+"b8:13":"żona → żon: ж.р. на -a → -Ø, без чередования.",
+"b8:14":"aktorka → aktorek: ж.р. на -ka → -ek (вставное e).",
+"b8:16":"walizka → walizek: ж.р. на -ka → -ek (вставное e).",
+"b8:17":"osoba → osób: ж.р., o → ó.",
+"b8:18":"opona → opon: ж.р. на -a → -Ø, без ó.",
+"b8:19":"dzielnica → dzielnic: ж.р. на -a → -Ø.",
+"b8:20":"patelnia → patelni: ж.р. на -ia → -i.",
+"b8:21":"cerkiew → cerkwi: ж.р., вставное e выпадает (cerkwi).",
+"b8:22":"butelka → butelek: ж.р. на -ka → -ek (вставное e).",
+"b4:1":"pani → pań: ж.р. на -i, в мн. dopełniacz -ań (pań), с чередованием и нулевым окончанием.",
+"b4:2":"historia → historii: ж.р. на -a, мн. dopełniacz на -i (historii).",
+"b4:3":"ciocia → cioć: ж.р. на -ia, мн. dopełniacz — нулевое окончание с потерей -i (cioć).",
+"b4:4":"bitwa → bitew: ж.р. на -wa, вставное e и нулевое окончание (bitew).",
+"b4:6":"mysz → myszy: ж.р. на шипящую мягкую, в dopełniacz ед. -y (myszy).",
+"b4:9":"pies → psów: м.р. одушевлённое, мн. -ów, корень меняется (pies → psów).",
+"b4:10":"święto → świąt: ср.р. на -o, мн. dopełniacz -Ø с чередованием ę → ą (świąt).",
+"b4:12":"dzień → dni: мн. dopełniacz от особой основы (dni), окончание нулевое.",
+"b4:14":"palec → palców: вставное e выпадает, окончание -ców (palców).",
+"b4:17":"drzewo → drzew: ср.р. на -o, мн. dopełniacz -Ø (drzew).",
+"b4:19":"ucho → uszu: ср.р. на -o, мн. dopełniacz от другой основы (uszu), а не ucha.",
+"b4:20":"oko → oka (ед.) в выражении «z oka» (ед. число, потому что речь об одном глазе).",
+"b4:21":"ręka → rąk: ж.р. на -a, мн. dopełniacz -Ą- (rąk), с ą вместо ę.",
+"b8:1":"sala → sal: ж.р. на -a, мн. dopełniacz -Ø с выпадением гласной (sal).",
+"b8:4":"marchew → marchwi: ж.р. мягкого типа, мн. dopełniacz -i с выпадением e (marchwi).",
+"b8:15":"noc → nocy: ж.р. на -c, мн. dopełniacz -y (nocy); прилагательное -ych (ciemnych).",
+"b25:10":"zdjąć → zdjęcie: отглагольное существительное на -cie (zdjęcie z afisza).",
+"b25:13":"zbudować → zbudowanie: отглагольное существительное на -anie / -owanie."
+};
+const ENDPOINT='https://script.google.com/macros/s/AKfycbyFmYC-t2NoxhA_93sEiqmmm9URaI6gzDK05QNmIo9BH_FC8AqKE3k4TlN-dRn3-wUt/exec';
+const APP_KEY='dopelniacz-2026-7731';
+async function sendResult(payload){
+  const ctrl=new AbortController();
+  const timer=setTimeout(()=>ctrl.abort(),6000);
+  try{
+    const r=await fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'text/plain'},body:JSON.stringify(Object.assign({},payload,{key:APP_KEY})),signal:ctrl.signal});
+    return await r.json();
+  }catch(e){return {ok:false};}
+  finally{clearTimeout(timer);}
+}
+function norm(s){return s.trim().toLowerCase().replace(/\s+/g,' ');}
+
+function build(){
+  Object.keys(BLOCKS).forEach(id=>{
+    const box=document.getElementById(id);
+    BLOCKS[id].forEach((it,i)=>{
+      const parts=it[0].split('___');
+      const div=document.createElement('div');
+      div.className='item';
+      let html='<span class="n">'+(i+1)+'</span>';
+      let k=0;
+      parts.forEach((t,j)=>{
+        html+=t;
+        if(j<parts.length-1){
+          html+='<input data-b="'+id+'" data-i="'+(i+1)+'" data-a="'+it[k+1]+'" aria-label="'+id+' '+(i+1)+'">';
+          k++;
+        }
+      });
+      div.innerHTML=html;
+      box.appendChild(div);
+    });
+  });
+}
+
+function checkAll(){
+  const stats={}; const errs=[]; window._rows=[];
+  document.querySelectorAll('.hint,.why').forEach(h=>h.remove());
+  document.querySelectorAll('input[data-a]').forEach(el=>{
+    const b=el.dataset.b; stats[b]=stats[b]||{ok:0,total:0};
+    stats[b].total++;
+    const alts=el.dataset.a.split('|').map(norm);
+    const v=norm(el.value);
+    window._rows.push([new Date().toISOString().slice(0,10),TITLES[b]||b,el.dataset.i,el.closest('.item').textContent.replace(/\s+/g,' ').trim(),el.value.trim()||'—',alts[0],alts.includes(v)?'✓':'✗']);
+    if(alts.includes(v)){stats[b].ok++; el.style.borderColor='var(--ok)';}
+    else{
+      el.style.borderColor='var(--bad)';
+      errs.push({b,i:el.dataset.i,wrote:el.value.trim()||'—',right:alts[0]});
+      const s=document.createElement('span');s.className='hint';s.textContent='→ '+alts[0];el.after(s);
+      const w=document.createElement('div');w.className='why';const auto = b==='b1' ? (alts[0].endsWith('a') ? 'Здесь нужно -a: это из списка «-a» (посуда, инструменты, спорт, месяцы, фрукты, валюты) или устойчивый узус. Сверьтесь со словарём.' : 'Здесь нужно -u: неодушевлённое мужское по умолчанию или из списка «-u» (транспорт, абстракции, жидкости, дни недели).') : WHY[b];
+      w.textContent='Почему: '+(NOTES2[b+'|'+el.dataset.a]||NOTES[b+':'+el.dataset.i]||auto);el.closest('.item').after(w);
+    }
+  });
+  let ok=0,total=0;
+  Object.values(stats).forEach(s=>{ok+=s.ok;total+=s.total;});
+  const pct=total?Math.round(ok/total*100):0;
+  let html='<div class="big">'+ok+' из '+total+' ('+pct+'%)</div><ul>';
+  Object.keys(TITLES).forEach(b=>{
+    const s=stats[b]; if(!s) return;
+    html+='<li>'+TITLES[b]+': '+s.ok+' из '+s.total+' ('+Math.round(s.ok/s.total*100)+'%)</li>';
+  });
+  html+='</ul>';
+  if(errs.length){
+    html+='<p><b>Ошибки:</b></p><ol>';
+    errs.forEach(e=>{html+='<li>'+TITLES[e.b].split(' · ')[0]+', № '+e.i+': вписано «'+e.wrote+'» · правильно «'+e.right+'»</li>';});
+    html+='</ol>';
+  } else html+='<p>Без ошибок 🎉</p>';
+  const rep=document.getElementById('report');
+  rep.innerHTML=html; rep.style.display='block';
+  window._txt=buildText(ok,total,pct,stats,errs);
+  const blocksObj={};
+  Object.keys(TITLES).forEach(b=>{const s=stats[b]; if(s) blocksObj[TITLES[b]]=s.ok+' из '+s.total;});
+  window._payload={date:new Date().toISOString().slice(0,10),percent:pct,correct:ok,total:total,blocks:blocksObj,errors:errs.map(e=>TITLES[e.b].split(' · ')[0]+' №'+e.i+': '+e.wrote+' → '+e.right)};
+  rep.scrollIntoView({behavior:'smooth',block:'start'});
+}
+
+function buildText(ok,total,pct,stats,errs){
+  let t='Dopełniacz · результат\n'+ok+' из '+total+' ('+pct+'%)\n';
+  Object.keys(TITLES).forEach(b=>{const s=stats[b]; if(s) t+=TITLES[b]+': '+s.ok+' из '+s.total+' ('+Math.round(s.ok/s.total*100)+'%)\n';});
+  if(errs.length){t+='Ошибки:\n';errs.forEach(e=>{t+='- '+TITLES[e.b].split(' · ')[0]+', № '+e.i+': вписано «'+e.wrote+'», правильно «'+e.right+'»\n';});}
+  else t+='Без ошибок\n';
+  return t;
+}
+
+function copyReport(ev){
+  const text=window._txt;
+  if(window._payload) sendResult(window._payload);
+  if(!text){alert('Сначала нажмите «Проверить всё».');return;}
+  const btn=ev.currentTarget;
+  const done=()=>{btn.textContent='Скопировано ✓';setTimeout(()=>btn.textContent='Скопировать результат для Анастасии',1800);};
+  const fb=()=>{const ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done();}catch(e){}ta.remove();};
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done,fb);}
+  else fb();
+}
+
+function copyTable(ev){
+  if(!window._rows||!window._rows.length){alert('Сначала нажмите «Проверить всё».');return;}
+  const head=['Дата','Блок','№','Задание','Ответ','Правильно','Результат'];
+  const lines=[head].concat(window._rows).map(r=>r.map(c=>String(c).replace(/[\t\n\r]/g,' ')).join('\t'));
+  const text=lines.join('\n');
+  const btn=ev.currentTarget;
+  const done=()=>{btn.textContent='Скопировано ✓';setTimeout(()=>btn.textContent='Скопировать таблицу для Таблиц',1800);};
+  const fb=()=>{const ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done();}catch(e){}ta.remove();};
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done,fb);}
+  else fb();
+}
+
+build();
+</script>
+</body>
+</html>
